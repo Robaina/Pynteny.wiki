@@ -1,5 +1,3 @@
-# pynteny search
-
 ## Description
 
 Query sequence database for HMM hits arranged in provided synteny structure.
