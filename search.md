@@ -4,7 +4,7 @@
 
 Query sequence database for HMM hits arranged in provided synteny structure.
 
-## Usage:
+## Usage
 
 ```bash
 usage: pynteny search [-h] [args] 
