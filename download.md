@@ -1,5 +1,3 @@
-# Description
-
 Download PGAP's HMM database from NCBI.
 
 # Usage:
@@ -16,3 +14,7 @@ usage: pynteny download [-h] [args]
 |`-o`|`--outdir`|`None`|path to the directory where to download HMM database. Defaults to pynteny's installation directory.|
 |`-u`|`--unpack`||unpack originally compressed database files|
 |`-l`|`--log`|`None`|path to log file. Log not written by default.|
+
+## Description
+
+download the latest version of the [NCBI Prokaryotic Genome Annotation Pipeline](https://github.com/ncbi/pgap) (PGAP) HMM database. Users may provide their own HMM database in the [search](https://github.com/Robaina/Pynteny/wiki/search) subcommand.
