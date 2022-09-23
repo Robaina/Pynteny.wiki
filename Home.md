@@ -1,4 +1,4 @@
-# Pynteny: synteny-aware HMM searches made easy
+![social_logo](https://user-images.githubusercontent.com/21340147/191948798-d98e8bc5-24aa-4e6c-aae4-5e2f29616b9a.png)
 
 Pynteny is a Python package to query sequence databases for synteny blocks through Hidden Markov Models (HMMs). It can be run in a command line interface or through a graphical interface. The command line tool is more complete and is intended to be employed in remote servers, whereas the graphical interface runs locally and may be easier to handle for some users (also intended for educational purposes).
 
