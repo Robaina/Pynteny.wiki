@@ -1,7 +1,4 @@
-# subcommand: build
-
 ## Description
-
 
 Translate nucleotide assembly file and assign contig and gene location info 
 to each identified ORF (using prodigal). Label predicted ORFs according to 
