@@ -10,3 +10,10 @@ These are the available subcommands, run as ```pynteny <subcommand> <options>```
 - [parse](https://github.com/Robaina/Pynteny/wiki/parse)
 - [tests](https://github.com/Robaina/Pynteny/wiki/tests)
 - [app](https://github.com/Robaina/Pynteny/wiki/app)
+
+
+## Citation
+
+If you use this software, please cite it as below:
+
+Semidán Robaina Estévez. (2022). Pynteny: synteny-aware hmm searches made easy(Version 0.0.2). Zenodo. https://doi.org/10.5281/zenodo.7048685
