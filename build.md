@@ -1,4 +1,4 @@
-# pynteny build
+# subcommand: build
 
 ## Description
 
