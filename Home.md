@@ -11,7 +11,9 @@ These are the available subcommands, run as ```pynteny <subcommand> <options>```
 - [tests](https://github.com/Robaina/Pynteny/wiki/tests)
 - [app](https://github.com/Robaina/Pynteny/wiki/app)
 
+## Examples
 
+There are two Jupyter notebooks with examples on how to use Pynteny's command-line interface as well as its Python API. Check them out [here](https://github.com/Robaina/Pynteny/tree/master/examples)!
 ## Citation
 
 If you use this software, please cite it as below:
