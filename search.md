@@ -15,11 +15,12 @@ usage: pynteny search [-h] [args]
 |`-i`|`--data`|`None`|path to peptide database|
 |`-d`|`--hmm_dir`|`None`|path to directory containing hmm (i.e, tigrfam or pfam) models.  The directory can contain more hmm models than used in the synteny structure.  It may also be the path to a compressed (tar, tar.gz, tgz) directory.  If not provided, hmm models (PGAP database) will be downloaded from the NCBI. (if not already downloaded)|
 |`-o`|`--outdir`|`None`|path to output directory|
-|`-x`|`--prefix`|`None`|prefix to be added to output files|
+|`-x`|`--prefix`|``|prefix to be added to output files|
 |`-p`|`--processes`|`None`|maximum number of processes available to HMMER. Defaults to all but one.|
 |`-a`|`--hmmsearch_args`|`None`|list of comma-separated additional arguments to hmmsearch for each input hmm.  A single argument may be provided, in which case the same additional argument is employed in all hmms.|
-|`-g`|`--gene_ids`|`False`|use gene symbols in synteny structure instead of HMM names.  If set, a path to the hmm database metadata file must be provided in argument '--hmm_meta'|
-|`-u`|`--unordered`|`False`|whether the HMMs should be arranged in the exact same order displayed in the synteny_structure or in any order If ordered, the filters would filter collinear rather than syntenic structures.|
+|`-g`|`--gene_ids`||use gene symbols in synteny structure instead of HMM names.  If set, a path to the hmm database metadata file must be provided in argument '--hmm_meta'|
+|`-u`|`--unordered`||whether the HMMs should be arranged in the exact same order displayed in the synteny_structure or in any order If ordered, the filters would filter collinear rather than syntenic structures.|
+|`-r`|`--reuse`||reuse hmmsearch result table in following synteny searches.  Do not delete hmm_results subdirectory for this option to work.|
 |`-m`|`--hmm_meta`|`None`|path to hmm database metadata file|
 |`-l`|`--log`|`None`|path to log file. Log not written by default.|
 
