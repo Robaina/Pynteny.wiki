@@ -23,6 +23,10 @@ To facilitate the construction of this database, Pynteny provides the subcommand
 
 Additionally, [`pynteny search`](https://github.com/Robaina/Pynteny/wiki/search) requires either the set of profile Hidden Markov Models (HMMs) used in the provided synteny structure or a database of profile HMMs from which to retrieve the necessary HMMs. The user may provide their own set of HMMs. However, the user may also download the entire [PGAP HMM database](https://academic.oup.com/nar/article/49/D1/D1020/6018440) through [`pynteny download`](https://github.com/Robaina/Pynteny/wiki/download), which will take care of downloading and storing the download path for future usage (by default any time no additional HMMs are provided as an argument in [`pynteny search`](https://github.com/Robaina/Pynteny/wiki/search)).
 
+Once both the peptide database and the required HMMs are ready, the user can query the peptide database with a text string encoding the query synteny structure such as the following:
+
+$>HMM_a \\:\\: n_{ab} \\:\\: > (HMM_{b1} | HMM_{b2}) \\:\\: n_{bc} \\:\\: < HMM_c$
+
 
 ## Examples
 
