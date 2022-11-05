@@ -25,8 +25,9 @@ Additionally, [`pynteny search`](https://github.com/Robaina/Pynteny/wiki/search)
 
 Once both the peptide database and the required HMMs are ready, the user can query the peptide database with a text string encoding the query synteny structure such as the following:
 
-$>HMM_a \\:\\: n_{ab} \\:\\: > (HMM_{b1} | HMM_{b2}) \\:\\: n_{bc} \\:\\: < HMM_c$
+$>HMM_a \\:\\: n_{ab} \\:\\: > (HMM_{b1} | HMM_{b2}) \\:\\: n_{bc} \\:\\: < HMM_c.$
 
+Where $HMM_a$ represents the name of the HMM to be used (corresponding to the file name without the extension), $n_{ab}$ is an integer representing the maximum number of genes between HMMs a and b, < and > indicate the strand in which to search for the HMM pattern, antisense and sense, respectively. Note that more than one HMM can be employed for a single gene in the structure, as indicated by the HMM group $(HMM_{b1} | HMM_{b2})$ above. In these cases, [`pynteny search`](https://github.com/Robaina/Pynteny/wiki/search) will search for sequences that matched any HMM contained within the HMM group.
 
 ## Examples
 
